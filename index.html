@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <h1>BASIC CALCULATOR</h1>
+
+        <div class="container">
+            <div class="output">
+                <input class="output-para" id="display" readonly placeholder="0">
+            </div>
+
+            <!--
+                data-value: actual number or operator text to add to the display
+                data-action: special commands that do not simply append text
+            -->
+            <div class="holder">
+                <button class="key keys" data-action="clear">AC</button>
+                <button class="key keys" data-action="toggle-sign">+/-</button>
+                <button class="key keys" data-action="percent">%</button>
+                <button class="key keys" data-value="/">/</button>
+            </div>
+
+            <div class="holder">
+                <button class="number type" data-value="7">7</button>
+                <button class="number type" data-value="8">8</button>
+                <button class="number type" data-value="9">9</button>
+                <button class="key number" data-value="*">x</button>
+            </div>
+
+            <div class="holder">
+                <button class="number type" data-value="4">4</button>
+                <button class="number type" data-value="5">5</button>
+                <button class="number type" data-value="6">6</button>
+                <button class="key number" data-value="-">-</button>
+            </div>
+
+            <div class="holder">
+                <button class="number type" data-value="1">1</button>
+                <button class="number type" data-value="2">2</button>
+                <button class="number type" data-value="3">3</button>
+                <button class="key" data-value="+">+</button>
+            </div>
+
+            <div class="holder holder-1">
+                <button class="bt-key bt-key-1" data-value="0">0</button>
+                <button class="bt-key bt-key-1" data-value=".">.</button>
+                <button class="bt-key bt-key-2" data-action="equals">=</button>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
